@@ -7,7 +7,7 @@ _임시 - 위키 개편 전 테스트_
 
 # Features
 ### Default signals replacement & Custom signals
-| ![default-semaphore](https://user-images.githubusercontent.com/77984422/179556256-88289e1c-90f1-4eda-ac13-8da8a714bbb1.png) | ![default-electric](https://user-images.githubusercontent.com/77984422/179557852-05332233-406a-469d-bdf4-6c3e51371188.png) | ![custom-shunting](https://user-images.githubusercontent.com/77984422/179561556-2581c920-aeb8-4f40-aa0e-4b974c6e5381.png) | ![custom-cabsignal](https://user-images.githubusercontent.com/77984422/179562645-15e2c13f-7c7a-4b96-9812-143e1f4d8cb0.png) | ![custom-subsidiary](https://user-images.githubusercontent.com/77984422/179566081-e882d111-6eca-42aa-8087-69e8f34d448f.png) | ![custom-misc](https://user-images.githubusercontent.com/77984422/179566571-624ed3c6-3a6d-4d6b-984b-dfb8c1466d57.png) |
+| ![default-semaphore](https://user-images.githubusercontent.com/77984422/179556256-88289e1c-90f1-4eda-ac13-8da8a714bbb1.png) | ![default-electric](https://user-images.githubusercontent.com/77984422/179557852-05332233-406a-469d-bdf4-6c3e51371188.png) | ![custom-shunting](https://user-images.githubusercontent.com/77984422/179568233-0b35b300-04eb-46d6-ba54-ce2960ae74eb.png) | ![custom-cabsignal](https://user-images.githubusercontent.com/77984422/179562645-15e2c13f-7c7a-4b96-9812-143e1f4d8cb0.png) | ![custom-subsidiary](https://user-images.githubusercontent.com/77984422/179566081-e882d111-6eca-42aa-8087-69e8f34d448f.png) | ![custom-misc](https://user-images.githubusercontent.com/77984422/179566571-624ed3c6-3a6d-4d6b-984b-dfb8c1466d57.png) |
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | Semaphore | Electric | Shunting | Cab-signal | Subsidiary | Misc |
 
