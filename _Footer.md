@@ -5,7 +5,7 @@
   </tr>
   <tr>
     <th align="right">Default signals replacement</th>
-    <td>Semaphore · Electric</td>
+    <td><a href="https://github.com/EightonEight/KoreanSignalSet/wiki/Default-Semaphore-signals">Semaphore</a> · Electric</td>
   </tr>
   <tr>
     <th align="right">Custom signals</th>
