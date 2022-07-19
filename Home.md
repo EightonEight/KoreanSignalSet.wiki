@@ -16,5 +16,11 @@ _임시 - 위키 개편 전 테스트_
  * South Korean railway signalling
 
 # Contributors
- * TELK (telk5093@gmail.com / http://telk.kr) - NML Codes and graphic edits
- * [@EightonEight](https://github.com/eightoneight) - Major Graphics
+### Code
+   * **TELK** ([@telk5093](https://github.com/telk5093), telk5093@gmail.com, http://telk.kr) - Major NML Code and minor graphic modifications
+### Graphics
+   * **EightonEight** ([@EightonEight](https://github.com/EightonEight), fbud818@naver.com) - Major Graphics
+### Special thanks:
+   * **kiwitreekor** ([@kiwitreekor](https://github.com/kiwitreekor)) - a nice assistant for multi-aspects signal in JGRPP
+
+Detail graphic contributes can be found at Authors of graphics page.
