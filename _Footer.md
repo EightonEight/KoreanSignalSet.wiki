@@ -1,7 +1,7 @@
 <div align="center">
 <table>
   <tr>
-    <th colspan="2">Features<br><sub>GRF Ver. 1.3.0</sub></th>
+    <th colspan="2">Features of Korean Signal Set<br><sub>Ver. 1.3.0</sub></th>
   </tr>
   <tr>
     <th align="right">Default signals replacement</th>
