@@ -92,7 +92,7 @@ Based in Korean Signal Set 1.3.0
   </tr>
   <tr>
     <th align="right">비고<br>Remarks</th>
-    <td>#14<br><class="footnote"><a href="#footnote_1">[Home]</a></class></td>
+    <td>#14<br><a href="#footnote_1">[Home]</a></td>
   </tr>
 </table>
 <br>
@@ -248,4 +248,4 @@ Based in Korean Signal Set 1.3.0
 <br>
 <br>
 <hr/>
-<p id="footnote_1" class="footnote">[Home]: 장내신호기 역할 <br> [Home]: Working like Home signal</p>
+<a name="footnote_1">[Home]: 장내신호기 역할 <br> [Home]: Working like Home signal</p>
