@@ -1,0 +1,252 @@
+Korean Signal Set 1.3.0 기준<br />
+Based in Korean Signal Set 1.3.0
+
+> [**목차 / Table of contents**](#toc)
+> * [**폐색 신호기 / Block signal**](#폐색-신호기--block-signal)
+> * [**입구 신호기 / Entry Signal**](#입구-신호기--entry-signal)
+> * [**출구 신호기 / Exit Signal**](#출구-신호기--exit-signal)
+> * [**복합 신호기 / Combo Signal**](#복합-신호기--combo-signal)
+> * [**프로그램 신호기 / Programmable Pre-Signal**](#프로그램-신호기--programmable-pre-signal)
+> * [**경로 신호기 / Path Signal**](#경로-신호기--path-signal)
+> * [**단방향 경로 신호기 / One-way Path Signal**](#단방향-경로-신호기--one-way-path-signal)
+> * [**진입금지 신호기 / No-Entry Signal**](#진입-금지-신호기--no-entry-signal)
+
+## 폐색 신호기 / Block Signal
+<table>
+  <tr>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/block/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/block/G.png"></div></td>
+  </tr>
+  <tr>
+    <th align="right">참고한 신호기<br>Signal reference</th>
+    <td>한국식 완목신호기<br>Korean semaphore signal</td>
+  </tr>
+  <tr>
+    <th align="right">참고한 표지<br>Sign reference</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">적용받는 매개변수<br>GRF parameter</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">사용가능 버전<br>Feature availability</th>
+    <td><code>OpenTTD 1.11~</code><br><code>JGRPP 0.40.5~</code></td>
+  </tr>
+  <tr>
+    <th align="right">비고<br>Remarks</th>
+    <td><a href="https://github.com/KoreanGRF/KoreanSignalSet/issues/1">#1</a></td>
+  </tr>
+</table>
+<br>
+
+## 입구 신호기 / Entry Signal
+<table>
+  <tr>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/entry/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/entry/G.png"></div></td>
+  </tr>
+  <tr>
+    <th align="right">참고한 신호기<br>Signal reference</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">참고한 표지<br>Sign reference</th>
+    <td>기본 게임 표지<br>Game optimized sign</td>
+  </tr>
+  <tr>
+    <th align="right">적용받는 매개변수<br>GRF parameter</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">사용가능 버전<br>Feature availability</th>
+    <td><code>OpenTTD 1.11~</code><br><code>JGRPP 0.40.5~</code></td>
+  </tr>
+  <tr>
+    <th align="right">비고<br>Remarks</th>
+    <td><a href="https://github.com/KoreanGRF/KoreanSignalSet/issues/14">#14</a></td>
+  </tr>
+</table>
+<br>
+
+## 출구 신호기 / Exit Signal
+<table>
+  <tr>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/exit/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/exit/G.png"></div></td>
+  </tr>
+  <tr>
+    <th align="right">참고한 신호기<br>Signal reference</th>
+    <td>통과 신호기<br>Passing Signal</td>
+  </tr>
+  <tr>
+    <th align="right">참고한 표지<br>Sign reference</th>
+    <td>기본 게임 표지<br>Game optimized sign</td>
+  </tr>
+  <tr>
+    <th align="right">적용받는 매개변수<br>GRF parameter</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">사용가능 버전<br>Feature availability</th>
+    <td><code>OpenTTD 1.11~</code><br><code>JGRPP 0.40.5~</code></td>
+  </tr>
+  <tr>
+    <th align="right">비고<br>Remarks</th>
+    <td>#14<br><class="footnote"><a href="#footnote_1">[Home]</a></class></td>
+  </tr>
+</table>
+<br>
+
+## 복합 신호기 / Combo Signal
+<table>
+  <tr>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/combo/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/combo/G.png"></div></td>
+  </tr>
+  <tr>
+    <th align="right">참고한 신호기<br>Signal reference</th>
+    <td>원방 신호기<br>Distance Signal</td>
+  </tr>
+  <tr>
+    <th align="right">참고한 표지<br>Sign reference</th>
+    <td>기본 게임 표지<br>Game optimized sign</td>
+  </tr>
+  <tr>
+    <th align="right">적용받는 매개변수<br>GRF parameter</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">사용가능 버전<br>Feature availability</th>
+    <td><code>OpenTTD 1.11~</code><br><code>JGRPP 0.40.5~</code></td>
+  </tr>
+  <tr>
+    <th align="right">비고<br>Remarks</th>
+    <td>#14</td>
+  </tr>
+</table>
+<br>
+
+## 프로그램 신호기 / Programmable Pre-Signal
+<table>
+  <tr>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/programmable/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/programmable/G.png"></div></td>
+  </tr>
+  <tr>
+    <th align="right">참고한 신호기<br>Signal reference</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">참고한 표지<br>Sign reference</th>
+    <td>기본 게임 표지<br>Game optimized sign</td>
+  </tr>
+  <tr>
+    <th align="right">적용받는 매개변수<br>GRF parameter</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">사용가능 버전<br>Feature availability</th>
+    <td><code>JGRPP 0.40.5~</code></td>
+  </tr>
+  <tr>
+    <th align="right">비고<br>Remarks</th>
+    <td>#14</td>
+  </tr>
+</table>
+<br>
+
+## 경로 신호기 / Path Signal
+<table>
+  <tr>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/path/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/path/G.png"></div></td>
+  </tr>
+  <tr>
+    <th align="right">참고한 신호기<br>Signal reference</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">참고한 표지<br>Sign reference</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">적용받는 매개변수<br>GRF parameter</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">사용가능 버전<br>Feature availability</th>
+    <td><code>OpenTTD 1.11~</code><br><code>JGRPP 0.40.5~</code></td>
+  </tr>
+  <tr>
+    <th align="right">비고<br>Remarks</th>
+    <td>#1</td>
+  </tr>
+</table>
+<br>
+
+## 단방향 경로 신호기 / One-way Path Signal
+<table>
+  <tr>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/oneway_path/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/oneway_path/G.png"></div></td>
+  </tr>
+  <tr>
+    <th align="right">참고한 신호기<br>Signal reference</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">참고한 표지<br>Sign reference</th>
+    <td>기본 게임 표지<br>Game optimized sign</td>
+  </tr>
+  <tr>
+    <th align="right">적용받는 매개변수<br>GRF parameter</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">사용가능 버전<br>Feature availability</th>
+    <td><code>OpenTTD 1.11~</code><br><code>JGRPP 0.40.5~</code></td>
+  </tr>
+  <tr>
+    <th align="right">비고<br>Remarks</th>
+    <td>#1</td>
+  </tr>
+</table>
+<br>
+
+## 진입 금지 신호기 / No-Entry Signal
+<table>
+  <tr>
+    <td> </td>
+    <th>Game optimized</td>
+    <th>Realistic</div></td>
+  </tr>
+  <tr>
+    <td> </td>
+    <td><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/electric/noentry/N.nonreal.png"></div></td>
+    <td><div align="center"><img src="https://user-images.githubusercontent.com/77984422/177758145-40b3c141-5b99-4cb6-b6c1-dcedb68eada7.png">←!링크!</div></td>
+  </tr>
+  <tr>
+    <th align="right">참고한 신호기<br>Signal reference</th>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th align="right">참고한 표지<br>Sign reference</th>
+    <td>기본 게임 표지<br>Game optimized sign</td>
+    <td>열차정지표지<br>Train Stop Indicator</td>
+  </tr>
+  <tr>
+    <th align="right">적용받는 매개변수<br>GRF parameter</th>
+    <td colspan="2"><code>Realistic</code></td>
+  </tr>
+  <tr>
+    <th align="right">사용가능 버전<br>Feature availability</th>
+    <td colspan="2"><code>JGRPP 0.43.0~</code></td>
+  </tr>
+  <tr>
+    <th align="right">비고<br>Remarks</th>
+    <td colspan="2"><a href="https://github.com/KoreanGRF/KoreanSignalSet/issues/32">#32</a></td>
+  </tr>
+</table>
+<br>
+
+
+
+<br>
+<br>
+<br>
+<p id="footnote_1" class="footnote">[Home]: 장내신호기 역할 <br> [Home]: Working like Home signal</p>
