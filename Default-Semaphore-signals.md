@@ -1,5 +1,6 @@
-Korean Signal Set 1.3.0 기준<br />
+Korean Signal Set 1.3.0 기준<br>
 Based in Korean Signal Set 1.3.0
+<br>
 
 > [**목차 / Table of contents**](#toc)
 > * [**폐색 신호기 / Block signal**](#폐색-신호기--block-signal)
@@ -10,11 +11,12 @@ Based in Korean Signal Set 1.3.0
 > * [**경로 신호기 / Path Signal**](#경로-신호기--path-signal)
 > * [**단방향 경로 신호기 / One-way Path Signal**](#단방향-경로-신호기--one-way-path-signal)
 > * [**진입금지 신호기 / No-Entry Signal**](#진입-금지-신호기--no-entry-signal)
+<br>
 
 ## 폐색 신호기 / Block Signal
 <table>
   <tr>
-    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/block/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/block/G.png"></div></td>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/block/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/block/G.png"></div></td>
   </tr>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
@@ -42,7 +44,7 @@ Based in Korean Signal Set 1.3.0
 ## 입구 신호기 / Entry Signal
 <table>
   <tr>
-    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/entry/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/entry/G.png"></div></td>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/entry/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/entry/G.png"></div></td>
   </tr>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
@@ -70,7 +72,7 @@ Based in Korean Signal Set 1.3.0
 ## 출구 신호기 / Exit Signal
 <table>
   <tr>
-    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/exit/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/exit/G.png"></div></td>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/exit/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/exit/G.png"></div></td>
   </tr>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
@@ -98,7 +100,7 @@ Based in Korean Signal Set 1.3.0
 ## 복합 신호기 / Combo Signal
 <table>
   <tr>
-    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/combo/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/combo/G.png"></div></td>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/combo/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/combo/G.png"></div></td>
   </tr>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
@@ -126,7 +128,7 @@ Based in Korean Signal Set 1.3.0
 ## 프로그램 신호기 / Programmable Pre-Signal
 <table>
   <tr>
-    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/programmable/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/programmable/G.png"></div></td>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/programmable/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/programmable/G.png"></div></td>
   </tr>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
@@ -154,7 +156,7 @@ Based in Korean Signal Set 1.3.0
 ## 경로 신호기 / Path Signal
 <table>
   <tr>
-    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/path/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/path/G.png"></div></td>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/path/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/path/G.png"></div></td>
   </tr>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
@@ -182,7 +184,7 @@ Based in Korean Signal Set 1.3.0
 ## 단방향 경로 신호기 / One-way Path Signal
 <table>
   <tr>
-    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/oneway_path/R.png"><br /><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/oneway_path/G.png"></div></td>
+    <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/oneway_path/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/oneway_path/G.png"></div></td>
   </tr>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
@@ -243,10 +245,7 @@ Based in Korean Signal Set 1.3.0
   </tr>
 </table>
 <br>
-
-
-
 <br>
 <br>
-<br>
+<hr/>
 <p id="footnote_1" class="footnote">[Home]: 장내신호기 역할 <br> [Home]: Working like Home signal</p>
