@@ -1,19 +1,19 @@
 Korean Signal Set 1.3.0 기준<br>
-Based in Korean Signal Set 1.3.0
+Based in Korean Signal Set 1.3.0<br>
 <br>
 
-> [**목차 / Table of contents**](#toc)
-> * [**폐색 신호기 / Block signal**](#폐색-신호기--block-signal)
-> * [**입구 신호기 / Entry Signal**](#입구-신호기--entry-signal)
-> * [**출구 신호기 / Exit Signal**](#출구-신호기--exit-signal)
-> * [**복합 신호기 / Combo Signal**](#복합-신호기--combo-signal)
-> * [**프로그램 신호기 / Programmable Pre-Signal**](#프로그램-신호기--programmable-pre-signal)
-> * [**경로 신호기 / Path Signal**](#경로-신호기--path-signal)
-> * [**단방향 경로 신호기 / One-way Path Signal**](#단방향-경로-신호기--one-way-path-signal)
-> * [**진입금지 신호기 / No-Entry Signal**](#진입-금지-신호기--no-entry-signal)
+> #### 목차 / Contents
+> 1. [**폐색 신호기 / Block signal**](#1-폐색-신호기--block-signal)
+> 2. [**입구 신호기 / Entry Signal**](#2-입구-신호기--entry-signal)
+> 3. [**출구 신호기 / Exit Signal**](#3-출구-신호기--exit-signal)
+> 4. [**복합 신호기 / Combo Signal**](#4-복합-신호기--combo-signal)
+> 5. [**프로그램 신호기 / Programmable Pre-Signal**](#5-프로그램-신호기--programmable-pre-signal)
+> 6. [**경로 신호기 / Path Signal**](#6-경로-신호기--path-signal)
+> 7. [**단방향 경로 신호기 / One-way Path Signal**](#7-단방향-경로-신호기--one-way-path-signal)
+> 8. [**진입금지 신호기 / No-Entry Signal**](#8-진입-금지-신호기--no-entry-signal)
 <br>
 
-## 폐색 신호기 / Block Signal
+## [1.](#목차--contents) 폐색 신호기 / Block Signal
 <table>
   <tr>
     <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/block/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/block/G.png"></div></td>
@@ -41,7 +41,7 @@ Based in Korean Signal Set 1.3.0
 </table>
 <br>
 
-## 입구 신호기 / Entry Signal
+## [2.](#목차--contents) 입구 신호기 / Entry Signal
 <table>
   <tr>
     <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/entry/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/entry/G.png"></div></td>
@@ -69,7 +69,7 @@ Based in Korean Signal Set 1.3.0
 </table>
 <br>
 
-## 출구 신호기 / Exit Signal
+## [3.](#목차--contents) 출구 신호기 / Exit Signal
 <table>
   <tr>
     <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/exit/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/exit/G.png"></div></td>
@@ -97,7 +97,7 @@ Based in Korean Signal Set 1.3.0
 </table>
 <br>
 
-## 복합 신호기 / Combo Signal
+## [4.](#목차--contents) 복합 신호기 / Combo Signal
 <table>
   <tr>
     <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/combo/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/combo/G.png"></div></td>
@@ -125,7 +125,7 @@ Based in Korean Signal Set 1.3.0
 </table>
 <br>
 
-## 프로그램 신호기 / Programmable Pre-Signal
+## [5.](#목차--contents) 프로그램 신호기 / Programmable Pre-Signal
 <table>
   <tr>
     <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/programmable/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/programmable/G.png"></div></td>
@@ -153,7 +153,7 @@ Based in Korean Signal Set 1.3.0
 </table>
 <br>
 
-## 경로 신호기 / Path Signal
+## [6.](#목차--contents) 경로 신호기 / Path Signal
 <table>
   <tr>
     <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/path/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/path/G.png"></div></td>
@@ -181,7 +181,7 @@ Based in Korean Signal Set 1.3.0
 </table>
 <br>
 
-## 단방향 경로 신호기 / One-way Path Signal
+## [7.](#목차--contents) 단방향 경로 신호기 / One-way Path Signal
 <table>
   <tr>
     <td colspan="2"><div align="center"><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/oneway_path/R.png"><br><img src="https://github.com/KoreanGRF/KoreanSignalSet/blob/master/src/semaphore/oneway_path/G.png"></div></td>
@@ -209,7 +209,7 @@ Based in Korean Signal Set 1.3.0
 </table>
 <br>
 
-## 진입 금지 신호기 / No-Entry Signal
+## [8.](#목차--contents) 진입 금지 신호기 / No-Entry Signal
 <table>
   <tr>
     <td> </td>
