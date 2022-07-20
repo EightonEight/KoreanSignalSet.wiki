@@ -3,10 +3,10 @@
 **Authors of graphics**<br>
 <br>
 
-# Features
+## Features
 ### Default signals replacement
 **[Semaphore](https://github.com/EightonEight/KoreanSignalSet/wiki/Default-Semaphore-signals)**<br>
-**Electric**<br>
+**[Electric](https://github.com/EightonEight/KoreanSignalSet/wiki/Default-Electric-signals)**<br>
 
 ### Custom signals
 **Shunting**<br>
