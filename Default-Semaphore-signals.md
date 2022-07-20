@@ -241,11 +241,11 @@ Based in Korean Signal Set 1.3.0<br>
   </tr>
   <tr>
     <th align="right">비고<br>Remarks</th>
-    <td colspan="2"><a href="https://github.com/KoreanGRF/KoreanSignalSet/issues/32">#32</a></td>
+    <td colspan="2"><a href="https://github.com/KoreanGRF/KoreanSignalSet/issues/21">#21</a>, <a href="https://github.com/KoreanGRF/KoreanSignalSet/issues/32">#32</a></td>
   </tr>
 </table>
 <br>
 <br>
 <br>
 <hr/>
-<a name="footnote_1">[Home]: 장내신호기 역할 <br> [Home]: Working like Home signal</p>
+<a name="footnote_1">[Home]: 장내신호기 역할 <br> [Home]: Working like Home signal</a>
