@@ -5,11 +5,11 @@
   </tr>
   <tr>
     <th align="right">Default signals replacement</th>
-    <td><a href="https://github.com/EightonEight/KoreanSignalSet/wiki/Default-Semaphore-signals">Semaphore</a> · Electric</td>
+    <td><a href="https://github.com/EightonEight/KoreanSignalSet/wiki/Default-Semaphore-signals">Semaphore</a> · <a href="https://github.com/EightonEight/KoreanSignalSet/wiki/Default-Electric-signals">Electric</a></td>
   </tr>
   <tr>
     <th align="right">Custom signals</th>
-    <td>Shunting · Cab-signal · Subsidiary · Misc</td>
+    <td><a href="https://github.com/EightonEight/KoreanSignalSet/wiki/Custom-Shunting-signals">Shunting</a> · Cab-signal · Subsidiary · Misc</td>
   </tr>
   <tr>
     <th align="right">See also</th>
