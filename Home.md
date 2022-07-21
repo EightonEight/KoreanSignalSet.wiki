@@ -12,7 +12,7 @@ _임시 - 위키 개편 전 테스트_
 
 ### See also
  * [GUI replacement](https://github.com/EightonEight/KoreanSignalSet/wiki/GUI-replacement)
- * [GRF parameters of KoreanSignalSet](https://github.com/EightonEight/KoreanSignalSet/wiki/GRF-parameters-of-Korean-Signal-Set)
+ * [GRF parameters of Korean Signal Set](https://github.com/EightonEight/KoreanSignalSet/wiki/GRF-parameters-of-Korean-Signal-Set)
  * South Korean railway signalling
 
 # Requirements
