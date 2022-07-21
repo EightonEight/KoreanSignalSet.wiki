@@ -13,6 +13,6 @@
   </tr>
   <tr>
     <th align="right">See also</th>
-    <td>GUI replacement · GRF parameters of KoreanSignalSet · South Korean railway signalling</td>
+    <td><a href="https://github.com/EightonEight/KoreanSignalSet/wiki/GUI-replacement">GUI replacement</a> · <a href="https://github.com/EightonEight/KoreanSignalSet/wiki/GRF-parameters-of-Korean-Signal-Set">GRF parameters of Korean Signal Set</a> · South Korean railway signalling</td>
   </tr>
 </table></div>
