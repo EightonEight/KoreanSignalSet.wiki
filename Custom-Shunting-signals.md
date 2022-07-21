@@ -80,7 +80,7 @@ Based in Korean Signal Set 1.3.0<br>
   </tr>
   <tr>
     <th align="right">적용받는 매개변수<br>GRF parameter</th>
-    <td colspan="2"><code>Aspect</code><br><code>Blue</code></td>
+    <td><code>Aspect</code><br><code>Blue</code></td>
   </tr>
   <tr>
     <th align="right">사용가능 버전<br>Feature availability</th>
@@ -108,7 +108,7 @@ Based in Korean Signal Set 1.3.0<br>
   </tr>
   <tr>
     <th align="right">적용받는 매개변수<br>GRF parameter</th>
-    <td colspan="2"><code>Aspect</code><br><code>Blue</code></td>
+    <td><code>Aspect</code><br><code>Blue</code></td>
   </tr>
   <tr>
     <th align="right">사용가능 버전<br>Feature availability</th>
