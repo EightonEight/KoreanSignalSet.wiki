@@ -11,9 +11,9 @@
 
 ### Custom signals
 **[Shunting](https://github.com/EightonEight/KoreanSignalSet/wiki/Custom-Shunting-signals)**<br>
-**Cab-signal**<br>
-**Subsidiary**<br>
-**Misc**<br>
+**[Cab-signal](https://github.com/EightonEight/KoreanSignalSet/wiki/Custom-Cab-signal)**<br>
+**[Subsidiary](https://github.com/EightonEight/KoreanSignalSet/wiki/Custom-Subsidiary-signals)**<br>
+**[Misc](https://github.com/EightonEight/KoreanSignalSet/wiki/Custom-Miscellaneous-signals)**<br>
 
 ### See also
 **GUI replacement**<br>
