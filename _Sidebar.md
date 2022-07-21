@@ -16,8 +16,8 @@
 **[Misc](https://github.com/EightonEight/KoreanSignalSet/wiki/Custom-Miscellaneous-signals)**<br>
 
 ### See also
-**GUI replacement**<br>
-**GRF parameters of KoreanSignalSet**<br>
+**[GUI replacement](https://github.com/EightonEight/KoreanSignalSet/wiki/GUI-replacement)**<br>
+**[GRF parameters of KoreanSignalSet](https://github.com/EightonEight/KoreanSignalSet/wiki/GRF-parameters-of-Korean-Signal-Set)**<br>
 **South Korean railway signalling**<br>
 <br>
 
