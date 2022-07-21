@@ -116,7 +116,7 @@ Based in Korean Signal Set 1.3.0<br>
   </tr>
   <tr>
     <th align="right">비고<br>Remarks</th>
-    <td>#31</a></td>
+    <td>#31</td>
   </tr>
 </table>
 <br>
