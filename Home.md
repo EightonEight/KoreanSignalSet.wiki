@@ -3,7 +3,7 @@ _임시 - 위키 개편 전 테스트_
 **Welcome to the KoreanSignalSet wiki!**
 
 # Introduction
-**Korean Signal Set** is NewGRF for [OpenTTD](http://www.openttd.org), which changes all types of signals into South Korean style.
+**Korean Signal Set** is NewGRF for [OpenTTD](http://www.openttd.org), which changes all types of signals into South Korean style and adds various custom signals.
 
 # Features
 ### Default signals replacement & Custom signals
