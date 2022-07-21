@@ -9,7 +9,7 @@
   </tr>
   <tr>
     <th align="right">Custom signals</th>
-    <td><a href="https://github.com/EightonEight/KoreanSignalSet/wiki/Custom-Shunting-signals">Shunting</a> · Cab-signal · Subsidiary · Misc</td>
+    <td><a href="https://github.com/EightonEight/KoreanSignalSet/wiki/Custom-Shunting-signals">Shunting</a> · <a href="https://github.com/EightonEight/KoreanSignalSet/wiki/Custom-Cab-signal">Cab-signal</a> · <a href="https://github.com/EightonEight/KoreanSignalSet/wiki/Custom-Subsidiary-signals">Subsidiary</a> · <a href="https://github.com/EightonEight/KoreanSignalSet/wiki/Custom-Miscellaneous-signals">Misc</a></td>
   </tr>
   <tr>
     <th align="right">See also</th>
