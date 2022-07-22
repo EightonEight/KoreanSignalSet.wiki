@@ -1,7 +1,7 @@
 # KoreanSignalSet wiki
 **[Home](https://github.com/EightonEight/KoreanSignalSet/wiki)**<br>
 <br>
-**Authors of graphics**<br>
+**[Authors of graphics](https://github.com/EightonEight/KoreanSignalSet/wiki/Authors-of-graphics)**<br>
 <br>
 
 ## Features
@@ -18,7 +18,7 @@
 ### See also
 **[GUI replacement](https://github.com/EightonEight/KoreanSignalSet/wiki/GUI-replacement)**<br>
 **[GRF parameters of Korean Signal Set](https://github.com/EightonEight/KoreanSignalSet/wiki/GRF-parameters-of-Korean-Signal-Set)**<br>
-**South Korean railway signalling**<br>
+**South Korean railway signalling** (KR / EN)<br>
 <br>
 
 ## Links
