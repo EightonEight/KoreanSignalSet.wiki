@@ -9,7 +9,7 @@ Based in Korean Signal Set 1.3.0<br>
 > 4. [**기본 + 등열식 입환신호기 / Default + Position-light Shunting Signal**](#4-기본--등열식-입환신호기--default--position-light-shunting-signal)
 <br>
 
-## [1.](#목차--contents) 색등식 입환신호기 / Color-light Shunting Signal
+## [1.](#목차--contents) [색등식 입환신호기](https://blog.naver.com/ianhan/120124451933) / Color-light Shunting Signal
 <table>
   <tr>
     <td colspan="2"><div align="center"><img src="https://user-images.githubusercontent.com/77984422/177723845-334106f6-42e9-4594-a4cc-f3af57189dfd.png"><br><img src="https://user-images.githubusercontent.com/77984422/177722896-4d1bfc1a-c201-40b0-8b2c-8b91876d8524.png">←!링크!</div></td>
@@ -37,7 +37,7 @@ Based in Korean Signal Set 1.3.0<br>
 </table>
 <br>
 
-## [2.](#목차--contents) 등열식 입환신호기 / Position-light Shunting Signal
+## [2.](#목차--contents) [등열식 입환신호기](http://photozou.jp/photo/show/50802/22032727) / Position-light Shunting Signal
 <table>
   <tr>
     <td colspan="2"><div align="center"><img src="https://user-images.githubusercontent.com/77984422/177723898-76337274-0c9b-47ad-853b-26ef40390627.png">←!링크!</div></td>
