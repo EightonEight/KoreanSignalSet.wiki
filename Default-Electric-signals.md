@@ -27,7 +27,7 @@ Based in Korean Signal Set 1.3.0<br>
   </tr>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
-    <td colspan="2">한국식 색등식 신호기<br>Korean color light signal</td>
+    <td colspan="2"><a href="https://blog.naver.com/krriblog/220845070255">한국식 색등식 신호기</a><br>Korean color light signal</td>
   </tr>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
@@ -68,7 +68,7 @@ Based in Korean Signal Set 1.3.0<br>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
     <td>기본 게임 표지<br>Game optimized sign</td>
-    <td>등열식 진로표시기<br>Junction indicator</td>
+    <td><a href="https://m9003s.tistory.com/16521605">등열식 진로표시기</a><br>Junction indicator</td>
   </tr>
   <tr>
     <th align="right">적용받는 매개변수<br>GRF parameter</th>
@@ -100,7 +100,7 @@ Based in Korean Signal Set 1.3.0<br>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
     <td>-</td>
-    <td>유도신호기<br>Caller signal</td>
+    <td><a href="https://blog.naver.com/junbum5/220485349488">유도신호기</a><br>Caller signal</td>
   </tr>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
@@ -142,7 +142,7 @@ Based in Korean Signal Set 1.3.0<br>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
     <td>기본 게임 표지<br>Game optimized sign</td>
-    <td>문자식 진로표시기<br>Alphanumeric junction indicator</td>
+    <td><a href="https://images.app.goo.gl/fKDmA3tuiHeBHzWJ6">문자식 진로표시기</a><br>Alphanumeric junction indicator</td>
   </tr>
   <tr>
     <th align="right">적용받는 매개변수<br>GRF parameter</th>
@@ -174,7 +174,7 @@ Based in Korean Signal Set 1.3.0<br>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
     <td>-</td>
-    <td>단등형 입환신호기<br>Searchlight-style shunting signal</td>
+    <td><a href="https://images.app.goo.gl/ju83E7cnqerkMkY98">단등형 입환신호기</a><br>Searchlight-style shunting signal</td>
   </tr>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
@@ -216,7 +216,7 @@ Based in Korean Signal Set 1.3.0<br>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
     <td>-</td>
-    <td>선별식별표지<br>Track identification sign</td>
+    <td><a href="https://images.app.goo.gl/tmhHT9PWG7oSEntv6">선별식별표지</a><br>Track identification sign</td>
   </tr>
   <tr>
     <th align="right">적용받는 매개변수<br>GRF parameter</th>
@@ -253,7 +253,7 @@ Based in Korean Signal Set 1.3.0<br>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
     <td>기본 게임 표지<br>Game optimized sign</td>
-    <td>자동식별표지<br>Signal block number sign</td>
+    <td><a href="https://images.app.goo.gl/4o3RymVs7wiXrH4KA">자동식별표지</a><br>Signal block number sign</td>
   </tr>
   <tr>
     <th align="right">적용받는 매개변수<br>GRF parameter</th>
@@ -290,7 +290,7 @@ Based in Korean Signal Set 1.3.0<br>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
     <td>기본 게임 표지<br>Game optimized sign</td>
-    <td>차량정지표지<br>Car Stop Indicator</td>
+    <td><a href="https://blog.naver.com/himang9999/110105917352">차량정지표지</a><br>Car Stop Indicator</td>
   </tr>
   <tr>
     <th align="right">적용받는 매개변수<br>GRF parameter</th>
