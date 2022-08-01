@@ -20,7 +20,7 @@ Based in Korean Signal Set 1.3.0<br>
   </tr>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
-    <td>한국식 완목신호기<br>Korean semaphore signal</td>
+    <td><a href="https://blog.naver.com/shalomengltd/70103523396">한국식 완목신호기</a><br>Korean semaphore signal</td>
   </tr>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
@@ -76,7 +76,7 @@ Based in Korean Signal Set 1.3.0<br>
   </tr>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
-    <td>통과 신호기<br>Passing Signal</td>
+    <td><a href="https://m9003s.tistory.com/16521604">통과 신호기</a><br>Passing Signal</td>
   </tr>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
@@ -104,7 +104,7 @@ Based in Korean Signal Set 1.3.0<br>
   </tr>
   <tr>
     <th align="right">참고한 신호기<br>Signal reference</th>
-    <td>원방 신호기<br>Distance Signal</td>
+    <td><a href="https://m9003s.tistory.com/16521604">원방 신호기</a><br>Distance Signal</td>
   </tr>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
@@ -229,7 +229,7 @@ Based in Korean Signal Set 1.3.0<br>
   <tr>
     <th align="right">참고한 표지<br>Sign reference</th>
     <td>기본 게임 표지<br>Game optimized sign</td>
-    <td>열차정지표지<br>Train Stop Indicator</td>
+    <td><a href="https://blog.naver.com/himang9999/110105919859">열차정지표지</a><br>Train Stop Indicator</td>
   </tr>
   <tr>
     <th align="right">적용받는 매개변수<br>GRF parameter</th>
