@@ -18,7 +18,6 @@
 ### See also
 **[GUI replacement](https://github.com/EightonEight/KoreanSignalSet/wiki/GUI-replacement)**<br>
 **[GRF parameters of Korean Signal Set](https://github.com/EightonEight/KoreanSignalSet/wiki/GRF-parameters-of-Korean-Signal-Set)**<br>
-**South Korean railway signalling** (KR / EN)<br>
 <br>
 
 ## Links
