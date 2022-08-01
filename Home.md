@@ -13,7 +13,6 @@ _임시 - 위키 개편 전 테스트_
 ### See also
  * [GUI replacement](https://github.com/EightonEight/KoreanSignalSet/wiki/GUI-replacement)
  * [GRF parameters of Korean Signal Set](https://github.com/EightonEight/KoreanSignalSet/wiki/GRF-parameters-of-Korean-Signal-Set)
- * South Korean railway signalling (KR / EN)
 
 # Requirements
  * Multi-aspect signalling requires a non-standard version of OpenTTD which supports this feature such as [JGR's patchpack](https://github.com/JGRennison/OpenTTD-patches) v0.43.0 or later.
@@ -25,7 +24,7 @@ _임시 - 위키 개편 전 테스트_
    * **TELK** ([@telk5093](https://github.com/telk5093), telk5093@gmail.com, http://telk.kr) - Major NML Code and minor graphic modifications
 ### Graphics
    * **EightonEight** ([@EightonEight](https://github.com/EightonEight), fbud818@naver.com) - Major Graphics
-### Special thanks:
+### Special thanks
    * **kiwitreekor** ([@kiwitreekor](https://github.com/kiwitreekor)) - a nice assistant for multi-aspects signal in JGRPP
 
 Detail graphic contributes can be found at [Authors of graphics page](https://github.com/EightonEight/KoreanSignalSet/wiki/Authors-of-graphics).
