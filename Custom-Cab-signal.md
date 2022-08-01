@@ -7,7 +7,7 @@ Based in Korean Signal Set 1.3.0<br>
 > 2. [**TVM(고속선용) 표지 / TVM(for high-speed rail) block marker**](#2-tvm고속선용-표지--tvmfor-high-speed-rail-block-marker)
 <br>
 
-## [1.](#목차--contents) ATC(일반선용) 진로개통표시기 및 표지 / ATC(for conventional rail) junction indicator & block marker
+## [1.](#목차--contents) [ATC(일반선용) 진로개통표시기](https://images.app.goo.gl/wdMQkpPGrCTZKYZ9A) 및 [표지](https://blog.naver.com/ianhan/120185444075) / ATC(for conventional rail) junction indicator & block marker
 <table>
   <tr>
     <td colspan="2"><div align="center"><img src="https://user-images.githubusercontent.com/77984422/177722037-85800eef-e7a7-43eb-ae88-2b8537ec6430.png"><br><img src="https://user-images.githubusercontent.com/77984422/177722096-77df5726-5fe4-4d47-aacb-0de4b0c816d8.png">←!링크!</div></td>
@@ -35,7 +35,7 @@ Based in Korean Signal Set 1.3.0<br>
 </table>
 <br>
 
-## [2.](#목차--contents) TVM(고속선용) 표지 / TVM(for high-speed rail) block marker
+## [2.](#목차--contents) [TVM(고속선용) 표지](https://blog.naver.com/djawpqhd/221820152024) / TVM(for high-speed rail) block marker
 <table>
   <tr>
     <td colspan="2"><div align="center"><img src="https://user-images.githubusercontent.com/77984422/177731321-dc8b1e58-a732-4a06-b881-2348a804039d.png">&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/77984422/177740818-213fdc10-39da-49b7-b2b2-d6c015aa2b80.png"><br><img src="https://user-images.githubusercontent.com/77984422/177731462-4b71a73f-893e-4fc6-9919-b6c44a148aea.png">&nbsp;&nbsp;&nbsp;<img src="https://user-images.githubusercontent.com/77984422/177740859-1c105795-717b-4b2f-b19d-9c9dabcbf1db.png">←!링크!</div></td>
