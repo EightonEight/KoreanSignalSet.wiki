@@ -21,6 +21,6 @@
 <br>
 
 ## Links
-**[TELKLAND](http://telk.kr)**<br>
+**[🔗 TELKLAND](http://telk.kr)**<br>
 <br>
-**Official download page** ([KR](https://telk.kr/ottd/newgrf/ko_signal_set/?lang=kr) / [EN](https://telk.kr/ottd/newgrf/ko_signal_set/?lang=en))
+**Official download page** ([🔗 KR](https://telk.kr/ottd/newgrf/ko_signal_set/?lang=kr) / [🔗 EN](https://telk.kr/ottd/newgrf/ko_signal_set/?lang=en))
